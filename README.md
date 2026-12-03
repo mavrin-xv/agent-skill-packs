@@ -4,7 +4,7 @@
 
 **Nineteen open-source packs that give an AI agent a real job in marketing and operations: SEO, ads, tracking, content, offers, analytics, a CRM, a sales bot and a family assistant.**
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Works with Claude Code](https://img.shields.io/badge/works%20with-Claude%20Code-orange) ![19 packs](https://img.shields.io/badge/packs-19-green)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20any%20SKILL.md%20agent-orange) ![19 packs](https://img.shields.io/badge/packs-19-green)
 
 Most agent "skills" are a prompt in a folder. These came out of daily work, so each pack ships the parts a prompt cannot do: scripts that count and score, gates that exit non-zero, a worked example with real output, and a list of what it will not do.
 
@@ -17,7 +17,7 @@ git clone https://github.com/mavrin-xv/seo-operator && cd seo-operator
 ./install.sh                 # or: ./install.sh --project
 ```
 
-In Claude Code you can skip the clone: `/plugin marketplace add mavrin-xv/seo-operator`, then `/plugin install seo-operator@seo-operator`. Swap the name for any pack below. Each pack is separate, and no two packs share a skill name, so you can install several side by side.
+In Claude Code you can skip the clone: `/plugin marketplace add mavrin-xv/seo-operator`, then `/plugin install seo-operator@seo-operator`. Swap the name for any pack below. For Codex or another agent that reads `SKILL.md`, clone the pack and copy the folders under its `skills/` into that agent's skills directory, or point the agent at them in the clone. On Windows, run `install.sh` from Git Bash or WSL and type `py -3` where the docs say `python3`. After install, the pack's `README.md` and `AGENTS.md` say what to ask the owner and which command proves it works. Each pack is separate, and no two packs share a skill name, so you can install several side by side.
 
 ## The packs
 
@@ -62,6 +62,8 @@ In Claude Code you can skip the clone: `/plugin marketplace add mavrin-xv/seo-op
 - You spend on ads: `google-ads-doctor` for search, `ads-creative-lab` for paid social.
 - You publish with AI and it shows: `anti-slop-kit`, then `ai-newsroom`.
 - You have a skill and no offer yet: `offer-lab`, then `landing-factory` and `lead-magnet-factory`.
+- Your numbers live in four tools and nobody trusts them: `marketing-analytics-hub`.
+- Leads from your site get lost in an inbox: `mini-crm-site`, or `telegram-sales-bot` if customers write to you in Telegram.
 
 ## What every pack has
 
@@ -69,6 +71,7 @@ In Claude Code you can skip the clone: `/plugin marketplace add mavrin-xv/seo-op
 - `skills/<name>/SKILL.md` per skill, with the detail in `references/` and the arithmetic in `scripts/`.
 - `examples/` with a fictional company and the real output of each script.
 - `install.sh` that backs up any skill it would overwrite.
+- A skeleton, slots and a method: the scripts and steps stay, the taste (design tokens, voice, formulas, thresholds) lives in slot files you fill, and `docs/build-your-own-canon.md` in each pack says how to fill them from your own references and data. The shared method is in [docs/build-your-own-canon.md](docs/build-your-own-canon.md).
 - No account names, keys or client data. Secrets come from environment variables you set.
 
 ## License
