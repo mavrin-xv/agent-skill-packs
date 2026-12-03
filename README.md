@@ -37,6 +37,13 @@ In Claude Code you can skip the clone: `/plugin marketplace add mavrin-xv/seo-op
 | [content-atomizer](https://github.com/mavrin-xv/content-atomizer) | One article or transcript into native posts per platform, each with its own angle. |
 | [creator-intel](https://github.com/mavrin-xv/creator-intel) | A creator teardown from a handle: metrics, outliers, hooks, CTA and what to copy. |
 | [youtube-operator](https://github.com/mavrin-xv/youtube-operator) | Topic choice, title and thumbnail before the script, a publish package and a review of what to change. |
+| [content-calendar](https://github.com/mavrin-xv/content-calendar) | A self-hosted Instagram posting calendar for several accounts, with skills to set it up, add posts and run it. |
+
+### Video
+| Pack | What it does |
+|---|---|
+| [video-replicate-kit](https://github.com/mavrin-xv/video-replicate-kit) | Rebuilds a reference video shot by shot: measure, pick an engine per shot, render, frame-diff until it matches. |
+| [social-clip-kit](https://github.com/mavrin-xv/social-clip-kit) | One social post into a short product clip with word-by-word captions on a Remotion template. |
 
 ### Offers and sales
 | Pack | What it does |
